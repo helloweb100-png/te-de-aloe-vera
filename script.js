@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Té de Áloe Vera — comportamiento de la landing
+   Té de Aloe Vera — comportamiento de la landing
    Regla de oro: todo contenido es visible por defecto; este script solo lo mejora.
    ========================================================================== */
 
@@ -477,7 +477,7 @@ const WHATSAPP_NUMERO = "528115243573";
       const tipo = form.querySelector('input[name="tipo"]:checked').value;
       const entrega = form.querySelector('input[name="entrega"]:checked').value;
       const nombre = $('#nombre').value.trim(), nota = $('#nota').value.trim();
-      let msg = 'Hola, quiero ' + v + ' botella' + (v > 1 ? 's' : '') + ' de té de áloe vera (' + tipo + '). Entrega: ' + entrega + '.';
+      let msg = 'Hola, quiero ' + v + ' botella' + (v > 1 ? 's' : '') + ' de té de aloe vera (' + tipo + '). Entrega: ' + entrega + '.';
       if (nombre) msg += ' Mi nombre: ' + nombre + '.';
       if (nota) msg += ' ' + nota;
       const w = window.open(waUrl(msg), '_blank');

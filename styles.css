@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Té de Áloe Vera — «Laboratorio vivo de áloe»
+   Té de Aloe Vera — «Laboratorio vivo de aloe»
    Mobile first (390 px → 768 px → 1100 px).
    El contenido es visible por defecto; los estados ocultos solo existen bajo .js
    ========================================================================== */
@@ -344,7 +344,7 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); line-height: 1.15; letter-spacing:
 .bien__sub { margin-top: 16px; max-width: 60ch; color: var(--tinta2); }
 .bien__vista { overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 20px 24px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
 .bien__pista { display: flex; gap: 16px; width: max-content; }
-.card { position: relative; flex: none; width: 80vw; max-width: 340px; scroll-snap-align: center; padding: 26px; border-radius: 28px; background: #fff; border: 1px solid rgba(27, 94, 32, .12); box-shadow: 0 20px 44px -26px rgba(27, 94, 32, .5); overflow: hidden; display: grid; align-content: start; gap: 14px; min-height: 380px; }
+.card { position: relative; flex: none; width: 80vw; max-width: 340px; scroll-snap-align: center; padding: 26px; border-radius: 28px; background: #fff; border: 1px solid rgba(27, 94, 32, .12); box-shadow: 0 20px 44px -26px rgba(27, 94, 32, .5); overflow: hidden; display: grid; align-content: start; gap: 14px; min-height: 190px; }
 .card__n { position: absolute; right: 16px; top: -6px; font-family: var(--f-d); font-weight: 800; font-size: 7.5rem; line-height: 1; letter-spacing: -.05em; color: rgba(123, 192, 67, .25); }
 .card__ic { width: 48px; height: 48px; color: var(--verde); position: relative; }
 .card h3 { color: var(--verde); position: relative; }
@@ -367,7 +367,7 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); line-height: 1.15; letter-spacing:
 @keyframes cae-b { from { transform: translateY(-160px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes sale-b { to { transform: scale(.4); opacity: 0; } }
 .caja__frente { position: absolute; left: 0; right: 0; bottom: 0; height: 92px; border-radius: 6px 6px 18px 18px; background: linear-gradient(180deg, #8F4A0E, #6b3708); border: 1px solid rgba(255, 255, 255, .15); }
-.caja__frente::after { content: "TÉ DE ÁLOE VERA"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: var(--f-m); font-size: .7rem; letter-spacing: .2em; color: rgba(244, 178, 74, .8); white-space: nowrap; }
+.caja__frente::after { content: "TÉ DE ALOE VERA"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: var(--f-m); font-size: .7rem; letter-spacing: .2em; color: rgba(244, 178, 74, .8); white-space: nowrap; }
 .caja__mas { position: absolute; right: 0; top: 0; padding: 6px 14px; border-radius: 999px; background: var(--ambar); color: var(--bosque); font-family: var(--f-m); font-weight: 700; font-size: .85rem; }
 .odo { display: flex; align-items: flex-end; gap: 4px; font-family: var(--f-d); font-weight: 800; font-size: clamp(4rem, 14vw, 6.5rem); line-height: 1; letter-spacing: -.04em; }
 .odo__d { height: 1em; overflow: hidden; width: .6em; text-align: center; }
@@ -631,7 +631,7 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); line-height: 1.15; letter-spacing:
     .js .paso.act { opacity: 1; background: rgba(123, 192, 67, .12); border-color: rgba(123, 192, 67, .5); }
     .js .abre__marco { width: calc(62vw + (100vw - 62vw) * var(--q)); height: calc(38svh + 62svh * var(--q)); }
 
-    .js .bien { height: 300svh; padding: 0; }
+    .js .bien { height: calc(100svh + var(--max, 0) * 2px); padding: 0; }
     .js .bien__pin { position: sticky; top: 0; height: 100svh; padding: 92px 0 28px; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 14px; overflow: clip; }
     .js .bien__cab { margin-bottom: 0; }
     .js .bien__cab .h2 { max-width: none; font-size: clamp(2rem, 4.6vw, 3.6rem); }

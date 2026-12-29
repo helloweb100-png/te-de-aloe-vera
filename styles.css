@@ -565,6 +565,7 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); line-height: 1.15; letter-spacing:
   .nav__cta { margin-left: 0; }
   .nav__pill { padding-left: 20px; }
   .hero__grid { grid-template-columns: 1.1fr .9fr; gap: 24px; }
+  .hero .h1 { font-size: clamp(3rem, 6vw, 5.4rem); }
   .hero__escena { --bh: clamp(380px, 62svh, 560px); }
   .proceso__grid { grid-template-columns: 1fr 1fr; align-items: center; column-gap: 64px; }
   .proceso__cab { grid-column: 1 / -1; }
